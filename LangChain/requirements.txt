@@ -1,0 +1,4 @@
+docling[all]
+opencv-python-headless
+onnxruntime
+easyocr
